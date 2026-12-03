@@ -61,8 +61,8 @@ Typical race meeting format: 3 x 5 minute heats, with 3 x 7 minute finals
 |19th September 2026|Race cancelled|
 |3rd October 2026|[Results]({% post_url 2026-10-03-results %})|
 |17th October 2026|[Results]({% post_url 2026-10-17-results %})|
-|31st October 2026||
-|28th November 2026||
+|31st October 2026|[Results]({% post_url 2026-10-31-results %})|
+|28th November 2026|[Results]({% post_url 2026-11-28-results %})|
 |12th December 2026||
 |CHRISTMAS BREAK||
 |9th January 2027||
