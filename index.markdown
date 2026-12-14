@@ -83,18 +83,18 @@ Typical race meeting format: 3 x 5 minute heats, with 3 x 7 minute finals
 
 |Date|Links|
 |:---|:---|
-|10th/11th April 2027|Iconic Cup 2027: R1 West London|
+|10th/11th April 2027|[Iconic Cup 2027: R1, West London](https://fb.me/e/5gSYdUBus)|
 |17th/18th April 2027|[BRCA 10th Electric Circuit Nationals: R1, Adur](https://fb.me/e/5uDgkHuPG)|
-|8th/9th May 2027|Iconic Cup 2027: R2 Carlisle|
+|8th/9th May 2027|[Iconic Cup 2027: R2, Carlisle](https://fb.me/e/8Ekn3etPk)|
 |8th/9th May 2027|[BRCA 10th Electric Circuit Nationals: R2, West London](https://fb.me/e/7wTfdJEHt)|
-|5th/6th June 2027|Iconic Cup 2027: R3 Cotswold|
+|5th/6th June 2027|[Iconic Cup 2027: R3, Cotswold](https://fb.me/e/91iXLm1W4)|
 |12th/13th June 2027|[BRCA 10th Electric Circuit Nationals: R3, Colchester](https://fb.me/e/azAXBakj4)|
-|3rd/4th July 2027|Iconic Cup 2027: R4 Halifax|
+|3rd/4th July 2027|[Iconic Cup 2027: R4, Halifax](https://fb.me/e/6UbxatMV4)|
 |3rd/4th July 2027|[BRCA 10th Electric Circuit Nationals: R4, Cotswolds](https://fb.me/e/5o3hzKKaW)|
 |31st July 2027, 1st August 2027|[BRCA 10th Electric Circuit Nationals: R5, Stafford](https://fb.me/e/5qRgHGCa4)|
-|7th/8th August 2027|Iconic Cup 2027: R5 Colchester|
+|7th/8th August 2027|[Iconic Cup 2027: R5, Colchester](https://fb.me/e/5tUZmBOJx)|
 |28th/29th August 2027|[Futaba Grand Prix 2027: West London](https://rcvision.co.uk/event?e=futaba-gp-2027)|
-|4th/5th September 2027|Iconic Cup 2027: R6 Broxtowe|
+|4th/5th September 2027|[Iconic Cup 2027: R6, Broxtowe](https://fb.me/e/b5M3QDduM)|
 |4th/5th September 2027|[BRCA 10th Electric Circuit Nationals: R6, Halifax](https://fb.me/e/5yHsn7hyD)|
 
 # Links
